@@ -5,10 +5,10 @@ Welcome to the Lightworld wiki!
 * Procedural Region Map
 
 ### Current: Basic playable avatar
-** Playable camera
-** Follows terrain
-** Basic avatar
-** Walks in 3rd person
+* Playable camera
+* Follows terrain
+* Basic avatar
+* Walks in 3rd person
 
 ### Next
 * Procedural vegetation: trees and bushes, a few procedural types, placed consistently with the map
