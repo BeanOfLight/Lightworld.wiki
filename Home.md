@@ -4,8 +4,7 @@ Welcome to the Lightworld wiki!
 ### Done
 * Procedural Region Map
 
-### Current
-* Basic playable avatar:
+### Current: Basic playable avatar
 ** Playable camera
 ** Follows terrain
 ** Basic avatar
