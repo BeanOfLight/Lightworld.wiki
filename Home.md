@@ -4,7 +4,7 @@ Welcome to the Lightworld wiki!
 ### Done
 * Procedural Region Map
 
-![Lightworld](basic-map/UpdatePic.jpg)
+![Lightworld](https://github.com/BeanOfLight/Lightworld/blob/master/basic-map/UpdatePic.jpg?raw=true)
 
 ### Current: Basic playable avatar
 * Playable camera - done
