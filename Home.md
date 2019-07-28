@@ -4,9 +4,11 @@ Welcome to the Lightworld wiki!
 ### Done
 * Procedural Region Map
 
+![Lightworld](basic-map/UpdatePic.jpg)
+
 ### Current: Basic playable avatar
-* Playable camera
-* Follows terrain
+* Playable camera - done
+* Follows terrain - done
 * Basic avatar
 * Walks in 3rd person
 
