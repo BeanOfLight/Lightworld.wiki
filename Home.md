@@ -10,8 +10,12 @@ Welcome to the LightWorld wiki!
 ![Lightworld: Mountains and water](https://github.com/BeanOfLight/Lightworld/blob/master/Demos/LightworldPic02.jpg)
 
 ### What's next
-* Trees: A few procedural types, placed consistently with the map
+* LightWorld Trees: A few procedural types, placed consistently with the map
 
 ### What's in the Future
-* Populating the world: Procedural Plants, Procedural village, Procedural Fauna
-* Bigger world: Start from generation of a larger map, concept of LOD with fast computing / low detail far away regions
+* Larger World: Start from generation of a larger map, concept of LOD with fast computing / low detail far away regions
+* Natural World: Procedural Plants, Procedural Fauna
+* Housed World: First procedural village. A couple of houses (can be entered) 
+* Diverse World: Biomes, multi-region rivers, glaciers and ice caps
+* Populated World: NPCs
+* Civilized World: Larger cities, connected with roads
