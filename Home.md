@@ -1,6 +1,6 @@
 Welcome to the LightWorld wiki!
 
-### Done
+### What's Done
 * Basic terrain generation - blocky
 ![Lightworld: First Look](https://github.com/BeanOfLight/Lightworld/blob/master/Demos/LightworldPic00.jpg)
 * First person tile navigation follows the terrain
@@ -11,10 +11,7 @@ Welcome to the LightWorld wiki!
 
 ### What's next
 * Trees: A few procedural types, placed consistently with the map
-* Rivers: Small rivers flowing from mountain to lake/sea
 
-### Future development
-* Procedural Plants
-* Procedural village
-* Procedural Fauna
-* Support for multiple terrain tiles and LOD
+### What's in the Future
+* Populating the world: Procedural Plants, Procedural village, Procedural Fauna
+* Bigger world: Start from generation of a larger map, concept of LOD with fast computing / low detail far away regions
